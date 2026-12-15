@@ -11,13 +11,13 @@ REST API built with Node.js, Express, MongoDB and JWT.
 
 ## APIs
 
-| Method | URL | Login needed | Description |
+| Method | URL | Description |
 | --- | --- | --- | --- |
-| POST | /api/auth/register | No | Register employee (`name`, `email`, `password`) |
-| POST | /api/auth/login | No | Login, returns JWT token (`email`, `password`) |
-| POST | /api/enquiries | No | Public enquiry form (`name`, `email`, `courseInterest`, optional `phone`) |
-| GET | /api/enquiries/unclaimed | Yes | All unclaimed enquiries |
-| GET | /api/enquiries/claimed | Yes | Enquiries claimed by the logged in employee |
-| PATCH | /api/enquiries/:id/claim | Yes | Claim an enquiry |
+| POST | /api/auth/register  | Register employee (`name`, `email`, `password`) |
+| POST | /api/auth/login  | Login, returns JWT token (`email`, `password`) |
+| POST | /api/enquiries | Public enquiry form (`name`, `email`, `courseInterest`, optional `phone`) |
+| GET | /api/enquiries/unclaimed  | All unclaimed enquiries |
+| GET | /api/enquiries/claimed  | Enquiries claimed by the logged in employee |
+| PATCH | /api/enquiries/:id/claim | Claim an enquiry |
 
 For APIs that need login, send the header `Authorization: Bearer <token>`.
